@@ -142,3 +142,6 @@ dist
 **/.test
 /.appanalyzer
 .DS_Store
+
+# 本地签名配置，模板见 build-profile.json5.example
+/build-profile.json5
